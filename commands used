@@ -1,0 +1,7 @@
+docker exec -it cont2 sh
+sh-4.2# mysql -u root -p
+Enter password:
+it will go to mysql
+show databases;
+use dbname
+select * FROM employees
